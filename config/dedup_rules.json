@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "dedup": {
+    "identifier_exact": {
+      "rule": "Two records sharing any normalized DOI, PMID, PMCID or arXiv-id (version-stripped) are the same work.",
+      "guard": "If shared-DOI records have normalized-title similarity < 0.60, do NOT auto-merge: emit arbitration entry of type identifier_conflict (possible DOI reuse, metadata error, or retraction notice sharing DOI).",
+      "title_similarity_guard_threshold": 0.60
+    },
+    "fuzzy": {
+      "blocking": "compare only within blocks of shared normalized-title prefix tokens (first 6 significant tokens) or shared year+-1; full pairwise only if corpus <= 300 records",
+      "title_similarity": "difflib.SequenceMatcher ratio on normalized titles (NFKC, casefold, tags stripped, punctuation removed, whitespace collapsed)",
+      "auto_merge_threshold": 0.92,
+      "arbitration_band": [0.75, 0.92],
+      "subtitle_containment": "if one normalized title is a prefix of the other and ratio >= 0.85, treat as fuzzy candidate",
+      "year_compatibility": "both years present: |diff| <= 1 (online-first vs issue year); one missing: allowed with note",
+      "author_requirement": "at least one shared family name (casefolded) OR one side has no authors; two non-empty author lists with zero overlap block fuzzy auto-merge",
+      "decision_record": "every merge decision stores: member rec_ids, decision basis (exact_id|fuzzy), matched identifiers, title similarity, year delta, author overlap, rule version"
+    },
+    "arbitration": {
+      "queue": "borderline fuzzy pairs and identifier conflicts go to arbitration.jsonl",
+      "resolution": "the agent (or a human) resolves each entry with decision merge|keep_separate and a reason; resolutions are applied deterministically and logged; unresolved entries keep records separate and are reported in status",
+      "default_if_unresolved": "keep_separate (conservative: never silently merge uncertain identities)"
+    },
+    "determinism": "records processed in sorted rec_id order; union-find merges in sorted edge order; no timestamps or random values in identity computation"
+  },
+  "merge": {
+    "work_id": "W + sha1(sorted normalized identifiers, else normalized-title + year)[:12]",
+    "field_priority": {
+      "doi": ["crossref", "publisher", "europepmc", "arxiv", "generic"],
+      "pmid": ["europepmc", "publisher", "crossref", "generic"],
+      "pmcid": ["europepmc", "publisher", "crossref", "generic"],
+      "title": ["crossref", "publisher", "europepmc", "arxiv", "generic"],
+      "venue_name": ["crossref", "europepmc", "publisher", "generic"],
+      "issn": ["crossref", "europepmc", "publisher"],
+      "publisher": ["crossref", "publisher", "europepmc"],
+      "type": ["crossref", "europepmc", "publisher", "generic"],
+      "volume": ["crossref", "europepmc", "publisher"],
+      "issue": ["crossref", "europepmc", "publisher"],
+      "pages": ["crossref", "europepmc", "publisher"],
+      "url": ["crossref", "publisher", "europepmc"],
+      "abstract": "longest_non_empty (tie: source priority)",
+      "authors": "most_complete (count of authors with family name; tie: source priority; keep all source variants)",
+      "year": "earliest_publication_year (min over dated semantics; alternatives kept with semantics)",
+      "references": "union_by_doi_else_key (per-source provenance kept)",
+      "citation_counts": "per_source_dict (never aggregated across sources)",
+      "flags": "any_source_true (evidence kept)"
+    },
+    "conflict_resolution": {
+      "definition": "two sources provide different non-null normalized values for the same scalar field",
+      "rule": "resolve by field_priority (or the field's special rule); record {field, values:[{source, rec_id, raw_pointer, value}], resolved_value, rule, note}",
+      "year_conflicts": "differences >= 1 year are always logged with each source's date semantics (issued vs pubYear vs firstPublicationDate); resolution earliest_publication_year; alternatives retained",
+      "never": "silently overwrite, average identifiers, or drop the losing value"
+    },
+    "missing_vs_unknown": "a merged field is null only if NO source provides it; record which sources lacked it and why (not_provided_by_source|empty_in_source|unparsed)"
+  },
+  "screening": {
+    "worksheet_batch_size": 10,
+    "decisions": "include|exclude|borderline, each with a reason tied to the case research question and explicit criteria",
+    "ranking": "tier(include=0,borderline=1) then agent relevance score (0-3, desc) then evidence strength (source count + identifier completeness, desc) then year (desc) then work_id (asc)",
+    "rule": "script never decides relevance; the agent judges from title/abstract/venue and records reasons; excluded records stay in the candidate set with their exclusion reason (auditable filtering, not deletion)"
+  },
+  "rule_version": "1.0.0"
+}

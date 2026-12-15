@@ -1,0 +1,3173 @@
+{
+ "case_id": "demo-minimal-001",
+ "example_notice": "EXAMPLE OUTPUT (示意输出) for the minimal invocation example; not a formal platform case result.",
+ "merged_records": [
+  {
+   "abstract": null,
+   "authors": [
+    {
+     "affiliation": "Department of Chemistry and Biochemistry, University of Washington, USA",
+     "family": "Gelb",
+     "full": "Michael Gelb",
+     "given": "Michael",
+     "orcid": null
+    }
+   ],
+   "citation_counts": {
+    "crossref_is_referenced_by_count": {
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source": "crossref",
+     "value": 0
+    }
+   },
+   "cluster_id": "C002",
+   "content_hash": "1bfb5425ec72",
+   "dates_by_source": {
+    "crossref:crossref_search_cong:10.3410/f.717969062.793474457": {
+     "first_publication": null,
+     "issued": "2013-04-11",
+     "pub_year": null,
+     "published_online": null,
+     "published_print": "2013-05-02"
+    }
+   },
+   "dedup_edges": [],
+   "field_provenance": {
+    "authors": {
+     "chosen_from": "crossref",
+     "completeness": 1,
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "rule": "most_complete",
+     "source_file": "materials/crossref_search_cong.json",
+     "variants": [
+      {
+       "n_authors": 1,
+       "source": "crossref"
+      }
+     ]
+    },
+    "title": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/0/title",
+     "original_value": "[\"Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.\"]",
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/0/type",
+     "original_value": "dataset",
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/0",
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "venue": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2013-04-11",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+       "semantics": "issued",
+       "source": "crossref",
+       "value": 2013
+      },
+      {
+       "date": "2013-05-02",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+       "semantics": "published_print",
+       "source": "crossref",
+       "value": 2013
+      }
+     ],
+     "chosen_from": "crossref",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "abstract"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "volume"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "issue"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "pages"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "references"
+    }
+   ],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": null,
+   "native_ids": {
+    "doi": "10.3410/f.717969062.793474457"
+   },
+   "normalization_notes": [],
+   "pages": null,
+   "references": [],
+   "sources": [
+    {
+     "query_id": "Q001",
+     "raw_pointer": "/message/items/0",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json"
+    }
+   ],
+   "title": "Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.",
+   "type": "dataset",
+   "type_raw": {
+    "crossref": "dataset"
+   },
+   "url": "https://doi.org/10.3410/f.717969062.793474457",
+   "venue": {
+    "issn": [],
+    "name": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
+    "name_alternatives": [],
+    "publisher": "H1 Connect"
+   },
+   "volume": null,
+   "work_id": "W169f29e50e68",
+   "year": 2013,
+   "year_alternatives": [
+    {
+     "date": "2013-04-11",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "semantics": "issued",
+     "source": "crossref",
+     "value": 2013
+    },
+    {
+     "date": "2013-05-02",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793474457",
+     "semantics": "published_print",
+     "source": "crossref",
+     "value": 2013
+    }
+   ],
+   "year_semantics": "earliest_publication_year (issued, crossref)"
+  },
+  {
+   "abstract": "Bacteria and archaea have evolved adaptive immune defenses, termed clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated (Cas) systems, that use short RNA to direct degradation of foreign nucleic acids. Here, we engineer the type II bacterial CRISPR system to function with custom guide RNA (gRNA) in human cells. For the endogenous AAVS1 locus, we obtained targeting rates of 10 to 25% in 293T cells, 13 to 8% in K562 cells, and 2 to 4% in induced pluripotent stem cells. We show that this process relies on CRISPR components; is sequence-specific; and, upon simultaneous introduction of multiple gRNAs, can effect multiplex editing of target loci. We also compute a genome-wide resource of ~190 K unique gRNAs targeting ~40.5% of human exons. Our results establish an RNA-guided editing tool for facile, robust, and multiplexable human genome engineering.",
+   "authors": [
+    {
+     "affiliation": null,
+     "family": "Mali",
+     "full": "Mali P",
+     "given": "Prashant",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Yang",
+     "full": "Yang L",
+     "given": "Luhan",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Esvelt",
+     "full": "Esvelt KM",
+     "given": "Kevin M",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Aach",
+     "full": "Aach J",
+     "given": "John",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Guell",
+     "full": "Guell M",
+     "given": "Marc",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "DiCarlo",
+     "full": "DiCarlo JE",
+     "given": "James E",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Norville",
+     "full": "Norville JE",
+     "given": "Julie E",
+     "orcid": null
+    },
+    {
+     "affiliation": null,
+     "family": "Church",
+     "full": "Church GM",
+     "given": "George M",
+     "orcid": null
+    }
+   ],
+   "citation_counts": {
+    "europepmc_citedByCount": {
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source": "europepmc",
+     "value": 7344
+    }
+   },
+   "cluster_id": "C006",
+   "content_hash": "22064fbc15b2",
+   "dates_by_source": {
+    "europepmc:europepmc_search_mali:23287722": {
+     "first_publication": "2013-01-03",
+     "issued": null,
+     "pub_year": 2013,
+     "published_online": null,
+     "published_print": null
+    }
+   },
+   "dedup_edges": [],
+   "field_provenance": {
+    "abstract": {
+     "chosen_from": "europepmc",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "rule": "longest_non_empty",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "authors": {
+     "chosen_from": "europepmc",
+     "completeness": 8,
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "rule": "most_complete",
+     "source_file": "materials/europepmc_search_mali.json",
+     "variants": [
+      {
+       "n_authors": 8,
+       "source": "europepmc"
+      }
+     ]
+    },
+    "issue": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "pages": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "title": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0/title",
+     "original_value": "RNA-guided human genome engineering via Cas9.",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source": "europepmc",
+     "source_file": "materials/europepmc_search_mali.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0/pubTypeList",
+     "original_value": "[\"research-article\", \"Journal Article\", \"Research Support, N.I.H., Extramural\"]",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source": "europepmc",
+     "source_file": "materials/europepmc_search_mali.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "venue": {
+     "chosen_from": "europepmc",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "volume": {
+     "chosen_from": "europepmc",
+     "field_pointer": "/resultList/result/0",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source_file": "materials/europepmc_search_mali.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2013-01-03",
+       "rec_id": "europepmc:europepmc_search_mali:23287722",
+       "semantics": "first_publication",
+       "source": "europepmc",
+       "value": 2013
+      },
+      {
+       "date": "2013",
+       "rec_id": "europepmc:europepmc_search_mali:23287722",
+       "semantics": "pub_year",
+       "source": "europepmc",
+       "value": 2013
+      }
+     ],
+     "chosen_from": "europepmc",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "europepmc"
+      }
+     ],
+     "field": "references"
+    }
+   ],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": "6121",
+   "native_ids": {
+    "doi": "10.1126/science.1232033",
+    "pmcid": "PMC3712628",
+    "pmid": "23287722"
+   },
+   "normalization_notes": [],
+   "pages": "823-826",
+   "references": [],
+   "sources": [
+    {
+     "query_id": "Q005",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "source": "europepmc",
+     "source_file": "materials/europepmc_search_mali.json"
+    }
+   ],
+   "title": "RNA-guided human genome engineering via Cas9.",
+   "type": "journal-article",
+   "type_raw": {
+    "europepmc": "research-article;Journal Article;Research Support, N.I.H., Extramural"
+   },
+   "url": "https://doi.org/10.1126/science.1232033",
+   "venue": {
+    "issn": [
+     "1095-9203"
+    ],
+    "name": "Science (New York, N.Y.)",
+    "name_alternatives": [],
+    "publisher": null
+   },
+   "volume": "339",
+   "work_id": "W7e3d7c55bc9f",
+   "year": 2013,
+   "year_alternatives": [
+    {
+     "date": "2013-01-03",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "semantics": "first_publication",
+     "source": "europepmc",
+     "value": 2013
+    },
+    {
+     "date": "2013",
+     "rec_id": "europepmc:europepmc_search_mali:23287722",
+     "semantics": "pub_year",
+     "source": "europepmc",
+     "value": 2013
+    }
+   ],
+   "year_semantics": "earliest_publication_year (first_publication, europepmc)"
+  },
+  {
+   "abstract": "Clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated (Cas) systems provide bacteria and archaea with adaptive immunity against viruses and plasmids by using CRISPR RNAs (crRNAs) to guide the silencing of invading nucleic acids. We show here that in a subset of these systems, the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand. The dual-tracrRNA:crRNA, when engineered as a single RNA chimera, also directs sequence-specific Cas9 dsDNA cleavage. Our study reveals a family of endonucleases that use dual-RNAs for site-specific DNA cleavage and highlights the potential to exploit the system for RNA-programmable genome editing.",
+   "authors": [
+    {
+     "affiliation": "Howard Hughes Medical Institute (HHMI), University of California, Berkeley, CA 94720, USA.",
+     "family": "Jinek",
+     "full": "Martin Jinek",
+     "given": "Martin",
+     "orcid": null
+    },
+    {
+     "affiliation": "Max F. Perutz Laboratories (MFPL), University of Vienna, A-1030 Vienna, Austria.",
+     "family": "Chylinski",
+     "full": "Krzysztof Chylinski",
+     "given": "Krzysztof",
+     "orcid": null
+    },
+    {
+     "affiliation": "The Laboratory for Molecular Infection Medicine Sweden, Umeå Centre for Microbial Research, Department of Molecular Biology, Umeå University, S-90187 Umeå, Sweden.",
+     "family": "Fonfara",
+     "full": "Ines Fonfara",
+     "given": "Ines",
+     "orcid": null
+    },
+    {
+     "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, CA 94720, USA.",
+     "family": "Hauer",
+     "full": "Michael Hauer",
+     "given": "Michael",
+     "orcid": null
+    },
+    {
+     "affiliation": "Howard Hughes Medical Institute (HHMI), University of California, Berkeley, CA 94720, USA.",
+     "family": "Doudna",
+     "full": "Jennifer A. Doudna",
+     "given": "Jennifer A.",
+     "orcid": null
+    },
+    {
+     "affiliation": "The Laboratory for Molecular Infection Medicine Sweden, Umeå Centre for Microbial Research, Department of Molecular Biology, Umeå University, S-90187 Umeå, Sweden.",
+     "family": "Charpentier",
+     "full": "Emmanuelle Charpentier",
+     "given": "Emmanuelle",
+     "orcid": null
+    }
+   ],
+   "citation_counts": {
+    "crossref_is_referenced_by_count": {
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source": "crossref",
+     "value": 16589
+    },
+    "europepmc_citedByCount": {
+     "rec_id": "europepmc:europepmc_search_jinek:22745249",
+     "source": "europepmc",
+     "value": 11954
+    }
+   },
+   "cluster_id": "C005",
+   "content_hash": "c0e44f2cd7f4",
+   "dates_by_source": {
+    "crossref:crossref_work_jinek:10.1126/science.1225829": {
+     "first_publication": null,
+     "issued": "2012-08-17",
+     "pub_year": null,
+     "published_online": null,
+     "published_print": "2012-08-17"
+    },
+    "europepmc:europepmc_search_jinek:22745249": {
+     "first_publication": "2012-06-28",
+     "issued": null,
+     "pub_year": 2012,
+     "published_online": null,
+     "published_print": null
+    }
+   },
+   "dedup_edges": [
+    {
+     "basis": "exact_id",
+     "id_type": "doi",
+     "id_value": "10.1126/science.1225829",
+     "rec_a": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "rec_b": "europepmc:europepmc_search_jinek:22745249",
+     "title_similarity": 1.0
+    }
+   ],
+   "field_provenance": {
+    "abstract": {
+     "chosen_from": "europepmc",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_jinek:22745249",
+     "rule": "longest_non_empty",
+     "source_file": "materials/europepmc_search_jinek.json"
+    },
+    "authors": {
+     "chosen_from": "crossref",
+     "completeness": 6,
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "rule": "most_complete",
+     "source_file": "materials/crossref_work_jinek.json",
+     "variants": [
+      {
+       "n_authors": 6,
+       "source": "crossref"
+      },
+      {
+       "n_authors": 6,
+       "source": "europepmc"
+      }
+     ]
+    },
+    "issue": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    "pages": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    "title": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/title",
+     "original_value": "[\"A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity\"]",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_jinek.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/type",
+     "original_value": "journal-article",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_jinek.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    "venue": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    "volume": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2012-08-17",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "semantics": "issued",
+       "source": "crossref",
+       "value": 2012
+      },
+      {
+       "date": "2012-08-17",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "semantics": "published_print",
+       "source": "crossref",
+       "value": 2012
+      },
+      {
+       "date": "2012-06-28",
+       "rec_id": "europepmc:europepmc_search_jinek:22745249",
+       "semantics": "first_publication",
+       "source": "europepmc",
+       "value": 2012
+      },
+      {
+       "date": "2012",
+       "rec_id": "europepmc:europepmc_search_jinek:22745249",
+       "semantics": "pub_year",
+       "source": "europepmc",
+       "value": 2012
+      }
+     ],
+     "chosen_from": "crossref",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": "6096",
+   "native_ids": {
+    "doi": "10.1126/science.1225829",
+    "pmcid": "PMC6286148",
+    "pmid": "22745249"
+   },
+   "normalization_notes": [],
+   "pages": "816-821",
+   "references": [
+    {
+     "doi": "10.1016/0076-6879(91)04028-m",
+     "key": "e_1_3_2_41_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.cell.2004.12.035",
+     "key": "e_1_3_2_31_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.cell.2009.07.040",
+     "key": "e_1_3_2_17_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.jmb.2009.08.011",
+     "key": "e_1_3_2_47_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.mib.2011.03.005",
+     "key": "e_1_3_2_4_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.molcel.2011.10.023",
+     "key": "e_1_3_2_20_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.molcel.2011.12.013",
+     "key": "e_1_3_2_21_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.molcel.2012.03.018",
+     "key": "e_1_3_2_19_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.molcel.2012.03.020",
+     "key": "e_1_3_2_35_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.str.2010.11.014",
+     "key": "e_1_3_2_8_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/s0021-9258(18)42412-x",
+     "key": "e_1_3_2_46_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/471588a",
+     "key": "e_1_3_2_25_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/gt.2008.145",
+     "key": "e_1_3_2_39_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature08703",
+     "key": "e_1_3_2_34_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature09523",
+     "key": "e_1_3_2_27_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature09886",
+     "key": "e_1_3_2_5_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature10402",
+     "key": "e_1_3_2_16_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature10886",
+     "key": "e_1_3_2_2_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt.1755",
+     "key": "e_1_3_2_37_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/ng.248",
+     "key": "e_1_3_2_42_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nrg2842",
+     "key": "e_1_3_2_38_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nrm2321",
+     "key": "e_1_3_2_32_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nrmicro2577",
+     "key": "e_1_3_2_22_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nsmb.2042",
+     "key": "e_1_3_2_9_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nsmb.2043",
+     "key": "e_1_3_2_12_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1042/bj20110901",
+     "key": "e_1_3_2_18_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1073/pnas.1102716108",
+     "key": "e_1_3_2_15_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1073/pnas.1104144108",
+     "key": "e_1_3_2_14_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1073/pnas.1112832108",
+     "key": "e_1_3_2_10_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1074/jbc.274.45.31896",
+     "key": "e_1_3_2_48_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1074/jbc.m111.238485",
+     "key": "e_1_3_2_13_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1093/bioinformatics/btl023",
+     "key": "e_1_3_2_44_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1093/bioinformatics/btp250",
+     "key": "e_1_3_2_45_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1093/nar/gkr606",
+     "key": "e_1_3_2_28_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1093/nar/gkr669",
+     "key": "e_1_3_2_29_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1099/mic.0.023960-0",
+     "key": "e_1_3_2_33_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1101/gad.1742908",
+     "key": "e_1_3_2_6_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1138140",
+     "key": "e_1_3_2_26_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1159689",
+     "key": "e_1_3_2_11_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1192272",
+     "key": "e_1_3_2_7_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1128/jb.01412-07",
+     "key": "e_1_3_2_30_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1146/annurev-genet-110410-132430",
+     "key": "e_1_3_2_3_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1186/1745-6150-1-7",
+     "key": "e_1_3_2_23_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1186/1745-6150-6-38",
+     "key": "e_1_3_2_24_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1534/genetics.110.120717",
+     "key": "e_1_3_2_36_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": null,
+     "key": "e_1_3_2_40_2",
+     "raw": "J. Sambrook E. F. Fritsch T. Maniatis Molecular Cloning: A Laboratory Manual (Cold Spring Harbor Laboratory Press Cold Spring Harbor NY ed. 2 1989).",
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": null,
+     "key": "e_1_3_2_43_2",
+     "raw": "Denman R. B., Using RNAFOLD to predict the activity of small catalytic RNAs. Biotechniques 15, 1090 (1993).8292343",
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref"
+      }
+     ],
+     "title": "Using RNAFOLD to predict the activity of small catalytic RNAs",
+     "year": 1993
+    }
+   ],
+   "sources": [
+    {
+     "query_id": "Q003",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_jinek.json"
+    },
+    {
+     "query_id": "Q004",
+     "raw_pointer": "/resultList/result/0",
+     "rec_id": "europepmc:europepmc_search_jinek:22745249",
+     "source": "europepmc",
+     "source_file": "materials/europepmc_search_jinek.json"
+    }
+   ],
+   "title": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+   "type": "journal-article",
+   "type_raw": {
+    "crossref": "journal-article",
+    "europepmc": "Research Support, Non-U.S. Gov't;research-article;Journal Article"
+   },
+   "url": "https://doi.org/10.1126/science.1225829",
+   "venue": {
+    "issn": [
+     "0036-8075",
+     "1095-9203"
+    ],
+    "name": "Science",
+    "name_alternatives": [
+     {
+      "source": "europepmc",
+      "value": "Science (New York, N.Y.)"
+     }
+    ],
+    "publisher": "American Association for the Advancement of Science (AAAS)"
+   },
+   "volume": "337",
+   "work_id": "W90003df417b2",
+   "year": 2012,
+   "year_alternatives": [
+    {
+     "date": "2012-08-17",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "semantics": "issued",
+     "source": "crossref",
+     "value": 2012
+    },
+    {
+     "date": "2012-08-17",
+     "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "semantics": "published_print",
+     "source": "crossref",
+     "value": 2012
+    },
+    {
+     "date": "2012-06-28",
+     "rec_id": "europepmc:europepmc_search_jinek:22745249",
+     "semantics": "first_publication",
+     "source": "europepmc",
+     "value": 2012
+    },
+    {
+     "date": "2012",
+     "rec_id": "europepmc:europepmc_search_jinek:22745249",
+     "semantics": "pub_year",
+     "source": "europepmc",
+     "value": 2012
+    }
+   ],
+   "year_semantics": "earliest_publication_year (issued, crossref)"
+  },
+  {
+   "abstract": null,
+   "authors": [
+    {
+     "affiliation": "Department of Anesthesiology, University of Pittsburgh, USA",
+     "family": "Homanics",
+     "full": "Gregg Homanics",
+     "given": "Gregg",
+     "orcid": "0000-0003-3641-8153"
+    }
+   ],
+   "citation_counts": {
+    "crossref_is_referenced_by_count": {
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source": "crossref",
+     "value": 0
+    }
+   },
+   "cluster_id": "C001",
+   "content_hash": "8b453f6a7812",
+   "dates_by_source": {
+    "crossref:crossref_search_cong:10.3410/f.717969062.793468610": {
+     "first_publication": null,
+     "issued": "2013-01-04",
+     "pub_year": null,
+     "published_online": null,
+     "published_print": "2013-01-14"
+    }
+   },
+   "dedup_edges": [],
+   "field_provenance": {
+    "authors": {
+     "chosen_from": "crossref",
+     "completeness": 1,
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "rule": "most_complete",
+     "source_file": "materials/crossref_search_cong.json",
+     "variants": [
+      {
+       "n_authors": 1,
+       "source": "crossref"
+      }
+     ]
+    },
+    "title": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/2/title",
+     "original_value": "[\"Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.\"]",
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/2/type",
+     "original_value": "dataset",
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/2",
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "venue": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2013-01-04",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+       "semantics": "issued",
+       "source": "crossref",
+       "value": 2013
+      },
+      {
+       "date": "2013-01-14",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+       "semantics": "published_print",
+       "source": "crossref",
+       "value": 2013
+      }
+     ],
+     "chosen_from": "crossref",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "abstract"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "volume"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "issue"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "pages"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "references"
+    }
+   ],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": null,
+   "native_ids": {
+    "doi": "10.3410/f.717969062.793468610"
+   },
+   "normalization_notes": [],
+   "pages": null,
+   "references": [],
+   "sources": [
+    {
+     "query_id": "Q001",
+     "raw_pointer": "/message/items/2",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json"
+    }
+   ],
+   "title": "Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.",
+   "type": "dataset",
+   "type_raw": {
+    "crossref": "dataset"
+   },
+   "url": "https://doi.org/10.3410/f.717969062.793468610",
+   "venue": {
+    "issn": [],
+    "name": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
+    "name_alternatives": [],
+    "publisher": "H1 Connect"
+   },
+   "volume": null,
+   "work_id": "W98b6951053db",
+   "year": 2013,
+   "year_alternatives": [
+    {
+     "date": "2013-01-04",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "semantics": "issued",
+     "source": "crossref",
+     "value": 2013
+    },
+    {
+     "date": "2013-01-14",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793468610",
+     "semantics": "published_print",
+     "source": "crossref",
+     "value": 2013
+    }
+   ],
+   "year_semantics": "earliest_publication_year (issued, crossref)"
+  },
+  {
+   "abstract": null,
+   "authors": [
+    {
+     "affiliation": "Department of Microbiology and Immunology, Montana State University, USA",
+     "family": "Wiedenheft",
+     "full": "Blake Wiedenheft",
+     "given": "Blake",
+     "orcid": null
+    }
+   ],
+   "citation_counts": {
+    "crossref_is_referenced_by_count": {
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source": "crossref",
+     "value": 0
+    }
+   },
+   "cluster_id": "C003",
+   "content_hash": "b5f1bf49e0f6",
+   "dates_by_source": {
+    "crossref:crossref_search_cong:10.3410/f.717969062.793488644": {
+     "first_publication": null,
+     "issued": "2013-12-18",
+     "pub_year": null,
+     "published_online": null,
+     "published_print": "2013-12-19"
+    }
+   },
+   "dedup_edges": [],
+   "field_provenance": {
+    "authors": {
+     "chosen_from": "crossref",
+     "completeness": 1,
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "rule": "most_complete",
+     "source_file": "materials/crossref_search_cong.json",
+     "variants": [
+      {
+       "n_authors": 1,
+       "source": "crossref"
+      }
+     ]
+    },
+    "title": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/1/title",
+     "original_value": "[\"Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.\"]",
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/1/type",
+     "original_value": "dataset",
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/items/1",
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "venue": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source_file": "materials/crossref_search_cong.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2013-12-18",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+       "semantics": "issued",
+       "source": "crossref",
+       "value": 2013
+      },
+      {
+       "date": "2013-12-19",
+       "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+       "semantics": "published_print",
+       "source": "crossref",
+       "value": 2013
+      }
+     ],
+     "chosen_from": "crossref",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "abstract"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "volume"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "issue"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "empty_in_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "pages"
+    },
+    {
+     "by_source": [
+      {
+       "reason": "not_provided_by_source",
+       "source": "crossref"
+      }
+     ],
+     "field": "references"
+    }
+   ],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": null,
+   "native_ids": {
+    "doi": "10.3410/f.717969062.793488644"
+   },
+   "normalization_notes": [],
+   "pages": null,
+   "references": [],
+   "sources": [
+    {
+     "query_id": "Q001",
+     "raw_pointer": "/message/items/1",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "source": "crossref",
+     "source_file": "materials/crossref_search_cong.json"
+    }
+   ],
+   "title": "Faculty Opinions recommendation of Multiplex genome engineering using CRISPR/Cas systems.",
+   "type": "dataset",
+   "type_raw": {
+    "crossref": "dataset"
+   },
+   "url": "https://doi.org/10.3410/f.717969062.793488644",
+   "venue": {
+    "issn": [],
+    "name": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
+    "name_alternatives": [],
+    "publisher": "H1 Connect"
+   },
+   "volume": null,
+   "work_id": "Wbf4b54793784",
+   "year": 2013,
+   "year_alternatives": [
+    {
+     "date": "2013-12-18",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "semantics": "issued",
+     "source": "crossref",
+     "value": 2013
+    },
+    {
+     "date": "2013-12-19",
+     "rec_id": "crossref:crossref_search_cong:10.3410/f.717969062.793488644",
+     "semantics": "published_print",
+     "source": "crossref",
+     "value": 2013
+    }
+   ],
+   "year_semantics": "earliest_publication_year (issued, crossref)"
+  },
+  {
+   "abstract": "Genome Editing Clustered regularly interspaced short palindromic repeats (CRISPR) function as part of an adaptive immune system in a range of prokaryotes: Invading phage and plasmid DNA is targeted for cleavage by complementary CRISPR RNAs (crRNAs) bound to a CRISPR-associated endonuclease (see the Perspective by van der Oost ). Cong et al. (p. 819 , published online 3 January) and Mali et al. (p. 823 , published online 3 January) adapted this defense system to function as a genome editing tool in eukaryotic cells.",
+   "authors": [
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Cong",
+     "full": "Le Cong",
+     "given": "Le",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Ran",
+     "full": "F. Ann Ran",
+     "given": "F. Ann",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Cox",
+     "full": "David Cox",
+     "given": "David",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Lin",
+     "full": "Shuailiang Lin",
+     "given": "Shuailiang",
+     "orcid": null
+    },
+    {
+     "affiliation": "Department of Biochemistry and Molecular Biophysics, College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA.",
+     "family": "Barretto",
+     "full": "Robert Barretto",
+     "given": "Robert",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Habib",
+     "full": "Naomi Habib",
+     "given": "Naomi",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Hsu",
+     "full": "Patrick D. Hsu",
+     "given": "Patrick D.",
+     "orcid": null
+    },
+    {
+     "affiliation": "Computational and Systems Biology Graduate Program and Koch Institute for Integrative Cancer Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.",
+     "family": "Wu",
+     "full": "Xuebing Wu",
+     "given": "Xuebing",
+     "orcid": null
+    },
+    {
+     "affiliation": "Laboratory of Bacteriology, The Rockefeller University, 1230 York Avenue, New York, NY 10065, USA.",
+     "family": "Jiang",
+     "full": "Wenyan Jiang",
+     "given": "Wenyan",
+     "orcid": null
+    },
+    {
+     "affiliation": "Laboratory of Bacteriology, The Rockefeller University, 1230 York Avenue, New York, NY 10065, USA.",
+     "family": "Marraffini",
+     "full": "Luciano A. Marraffini",
+     "given": "Luciano A.",
+     "orcid": null
+    },
+    {
+     "affiliation": "Broad Institute of MIT and Harvard, 7 Cambridge Center, Cambridge, MA 02142, USA, and McGovern Institute for Brain Research, Department of Brain and Cognitive Sciences, Department of Biological Engineering, Massachusetts Institute of Technology (MIT), Cambridge, MA 02139, USA.",
+     "family": "Zhang",
+     "full": "Feng Zhang",
+     "given": "Feng",
+     "orcid": null
+    }
+   ],
+   "citation_counts": {
+    "crossref_is_referenced_by_count": {
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source": "crossref",
+     "value": 14734
+    }
+   },
+   "cluster_id": "C004",
+   "content_hash": "6639e1fd2aa9",
+   "dates_by_source": {
+    "crossref:crossref_work_cong:10.1126/science.1231143": {
+     "first_publication": null,
+     "issued": "2013-02-15",
+     "pub_year": null,
+     "published_online": null,
+     "published_print": "2013-02-15"
+    },
+    "publisher:publisher_record_cong:0": {
+     "first_publication": null,
+     "issued": "2013-02-15",
+     "pub_year": 2013,
+     "published_online": null,
+     "published_print": null
+    }
+   },
+   "dedup_edges": [
+    {
+     "basis": "exact_id",
+     "id_type": "doi",
+     "id_value": "10.1126/science.1231143",
+     "rec_a": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "rec_b": "publisher:publisher_record_cong:0",
+     "title_similarity": 1.0
+    }
+   ],
+   "field_provenance": {
+    "abstract": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "rule": "longest_non_empty",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "authors": {
+     "chosen_from": "crossref",
+     "completeness": 11,
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "rule": "most_complete",
+     "source_file": "materials/crossref_work_cong.json",
+     "variants": [
+      {
+       "n_authors": 11,
+       "source": "crossref"
+      },
+      {
+       "n_authors": 11,
+       "source": "publisher"
+      }
+     ]
+    },
+    "issue": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "pages": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "title": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/title",
+     "original_value": "[\"Multiplex Genome Engineering Using CRISPR/Cas Systems\"]",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_cong.json",
+     "truncated": false
+    },
+    "type": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message/type",
+     "original_value": "journal-article",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_cong.json",
+     "truncated": false
+    },
+    "url": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "venue": {
+     "chosen_from": "crossref",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "volume": {
+     "chosen_from": "crossref",
+     "field_pointer": "/message",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    "year": {
+     "alternatives": [
+      {
+       "date": "2013-02-15",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "semantics": "issued",
+       "source": "crossref",
+       "value": 2013
+      },
+      {
+       "date": "2013-02-15",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "semantics": "published_print",
+       "source": "crossref",
+       "value": 2013
+      },
+      {
+       "date": "2013-02-15",
+       "rec_id": "publisher:publisher_record_cong:0",
+       "semantics": "issued",
+       "source": "publisher",
+       "value": 2013
+      },
+      {
+       "date": "2013",
+       "rec_id": "publisher:publisher_record_cong:0",
+       "semantics": "pub_year",
+       "source": "publisher",
+       "value": 2013
+      }
+     ],
+     "chosen_from": "crossref",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "rule": "earliest_publication_year"
+    }
+   },
+   "fields_missing": [],
+   "flag_evidence": [],
+   "flags": {
+    "correction": false,
+    "preprint": false,
+    "retracted": false
+   },
+   "issue": "6121",
+   "native_ids": {
+    "doi": "10.1126/science.1231143"
+   },
+   "normalization_notes": [
+    "publisher author parsing is heuristic"
+   ],
+   "pages": "819-823",
+   "references": [
+    {
+     "doi": "10.1007/978-1-60761-753-2_15",
+     "key": "e_1_3_2_33_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1016/j.cell.2009.01.045",
+     "key": "e_1_3_2_26_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1017/s0033583505004063",
+     "key": "e_1_3_2_12_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature02873",
+     "key": "e_1_3_2_27_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature07755",
+     "key": "e_1_3_2_25_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature09523",
+     "key": "e_1_3_2_15_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nature09886",
+     "key": "e_1_3_2_20_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt.1590",
+     "key": "e_1_3_2_30_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt.1755",
+     "key": "e_1_3_2_8_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt.1775",
+     "key": "e_1_3_2_7_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt.2170",
+     "key": "e_1_3_2_9_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nbt1319",
+     "key": "e_1_3_2_3_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nmeth.1542",
+     "key": "e_1_3_2_4_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nmeth.1648",
+     "key": "e_1_3_2_28_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1038/nrmicro2577",
+     "key": "e_1_3_2_18_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1073/pnas.1208507109",
+     "key": "e_1_3_2_14_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1093/nar/gkr606",
+     "key": "e_1_3_2_21_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1099/mic.0.023960-0",
+     "key": "e_1_3_2_24_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1078395",
+     "key": "e_1_3_2_2_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1159689",
+     "key": "e_1_3_2_32_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1178811",
+     "key": "e_1_3_2_10_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1178817",
+     "key": "e_1_3_2_11_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1179555",
+     "key": "e_1_3_2_17_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1207773",
+     "key": "e_1_3_2_5_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1225829",
+     "key": "e_1_3_2_13_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1126/science.1232033",
+     "key": "e_1_3_2_29_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1128/jb.01412-07",
+     "key": "e_1_3_2_23_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1146/annurev-food-022811-101134",
+     "key": "e_1_3_2_31_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1146/annurev-genet-110410-132430",
+     "key": "e_1_3_2_19_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1146/annurev.micro.112408.134123",
+     "key": "e_1_3_2_16_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1371/journal.pone.0040913",
+     "key": "e_1_3_2_22_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    },
+    {
+     "doi": "10.1534/genetics.110.120717",
+     "key": "e_1_3_2_6_2",
+     "raw": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ],
+     "title": null,
+     "year": null
+    }
+   ],
+   "sources": [
+    {
+     "query_id": "Q002",
+     "raw_pointer": "/message",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "source": "crossref",
+     "source_file": "materials/crossref_work_cong.json"
+    },
+    {
+     "query_id": "Q006",
+     "raw_pointer": "",
+     "rec_id": "publisher:publisher_record_cong:0",
+     "source": "publisher",
+     "source_file": "materials/publisher_record_cong.json"
+    }
+   ],
+   "title": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
+   "type": "journal-article",
+   "type_raw": {
+    "crossref": "journal-article",
+    "publisher": "Research Article"
+   },
+   "url": "https://doi.org/10.1126/science.1231143",
+   "venue": {
+    "issn": [
+     "0036-8075",
+     "1095-9203"
+    ],
+    "name": "Science",
+    "name_alternatives": [],
+    "publisher": "American Association for the Advancement of Science (AAAS)"
+   },
+   "volume": "339",
+   "work_id": "Wfef53642db06",
+   "year": 2013,
+   "year_alternatives": [
+    {
+     "date": "2013-02-15",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "semantics": "issued",
+     "source": "crossref",
+     "value": 2013
+    },
+    {
+     "date": "2013-02-15",
+     "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+     "semantics": "published_print",
+     "source": "crossref",
+     "value": 2013
+    },
+    {
+     "date": "2013-02-15",
+     "rec_id": "publisher:publisher_record_cong:0",
+     "semantics": "issued",
+     "source": "publisher",
+     "value": 2013
+    },
+    {
+     "date": "2013",
+     "rec_id": "publisher:publisher_record_cong:0",
+     "semantics": "pub_year",
+     "source": "publisher",
+     "value": 2013
+    }
+   ],
+   "year_semantics": "earliest_publication_year (issued, crossref)"
+  }
+ ],
+ "dedup_report": {
+  "clusters": [
+   {
+    "cluster_id": "C001",
+    "edges": [],
+    "members": [
+     "crossref:crossref_search_cong:10.3410/f.717969062.793468610"
+    ]
+   },
+   {
+    "cluster_id": "C002",
+    "edges": [],
+    "members": [
+     "crossref:crossref_search_cong:10.3410/f.717969062.793474457"
+    ]
+   },
+   {
+    "cluster_id": "C003",
+    "edges": [],
+    "members": [
+     "crossref:crossref_search_cong:10.3410/f.717969062.793488644"
+    ]
+   },
+   {
+    "cluster_id": "C004",
+    "edges": [
+     {
+      "basis": "exact_id",
+      "id_type": "doi",
+      "id_value": "10.1126/science.1231143",
+      "rec_a": "crossref:crossref_work_cong:10.1126/science.1231143",
+      "rec_b": "publisher:publisher_record_cong:0",
+      "title_similarity": 1.0
+     }
+    ],
+    "members": [
+     "crossref:crossref_work_cong:10.1126/science.1231143",
+     "publisher:publisher_record_cong:0"
+    ]
+   },
+   {
+    "cluster_id": "C005",
+    "edges": [
+     {
+      "basis": "exact_id",
+      "id_type": "doi",
+      "id_value": "10.1126/science.1225829",
+      "rec_a": "crossref:crossref_work_jinek:10.1126/science.1225829",
+      "rec_b": "europepmc:europepmc_search_jinek:22745249",
+      "title_similarity": 1.0
+     }
+    ],
+    "members": [
+     "crossref:crossref_work_jinek:10.1126/science.1225829",
+     "europepmc:europepmc_search_jinek:22745249"
+    ]
+   },
+   {
+    "cluster_id": "C006",
+    "edges": [],
+    "members": [
+     "europepmc:europepmc_search_mali:23287722"
+    ]
+   }
+  ],
+  "arbitration": [],
+  "conflicts": [
+   {
+    "field": "authors",
+    "note": "all source variants retained in provenance",
+    "resolved_value": "authors from crossref (11 with family names)",
+    "rule": "most_complete",
+    "values": [
+     {
+      "first_author": "Le Cong",
+      "n_authors": 11,
+      "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+      "source": "crossref"
+     },
+     {
+      "first_author": "Le Cong",
+      "n_authors": 11,
+      "rec_id": "publisher:publisher_record_cong:0",
+      "source": "publisher"
+     }
+    ],
+    "work_id": "Wfef53642db06"
+   },
+   {
+    "field": "title",
+    "note": "alternatives retained",
+    "resolved_value": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+    "rule": "field_priority:title",
+    "values": [
+     {
+      "raw_pointer": "/message",
+      "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+      "source": "crossref",
+      "value": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity"
+     },
+     {
+      "rec_id": "europepmc:europepmc_search_jinek:22745249",
+      "source": "europepmc",
+      "value": "A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity."
+     }
+    ],
+    "work_id": "W90003df417b2"
+   },
+   {
+    "field": "venue.name",
+    "note": "journal name variants (full vs abbreviated) are common across sources",
+    "resolved_value": "Science",
+    "rule": "field_priority:venue_name",
+    "values": [
+     {
+      "source": "crossref",
+      "value": "Science"
+     },
+     {
+      "source": "europepmc",
+      "value": "Science (New York, N.Y.)"
+     }
+    ],
+    "work_id": "W90003df417b2"
+   },
+   {
+    "field": "authors",
+    "note": "all source variants retained in provenance",
+    "resolved_value": "authors from crossref (6 with family names)",
+    "rule": "most_complete",
+    "values": [
+     {
+      "first_author": "Martin Jinek",
+      "n_authors": 6,
+      "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+      "source": "crossref"
+     },
+     {
+      "first_author": "Jinek M",
+      "n_authors": 6,
+      "rec_id": "europepmc:europepmc_search_jinek:22745249",
+      "source": "europepmc"
+     }
+    ],
+    "work_id": "W90003df417b2"
+   }
+  ],
+  "stats": {
+   "arbitration_resolved": 0,
+   "arbitration_total": 0,
+   "arbitration_unresolved": 0,
+   "clusters": 6,
+   "exact_edges": 2,
+   "fuzzy_edges": 0,
+   "records": 8
+  },
+  "rule_version": "1.0.0"
+ },
+ "coverage_report": {
+  "available_sources": [
+   "crossref",
+   "europepmc",
+   "publisher"
+  ],
+  "declared_but_unavailable": [
+   "arxiv"
+  ],
+  "declared_sources": [
+   "crossref",
+   "europepmc",
+   "publisher",
+   "arxiv"
+  ],
+  "single_source_works": [
+   "W169f29e50e68",
+   "W7e3d7c55bc9f",
+   "W98b6951053db",
+   "Wbf4b54793784"
+  ],
+  "source_field_fill_matrix": {
+   "crossref": {
+    "abstract": 0.4,
+    "authors": 1.0,
+    "doi": 1.0,
+    "issue": 0.4,
+    "pages": 0.4,
+    "pmcid": 0.0,
+    "pmid": 0.0,
+    "references": 0.4,
+    "title": 1.0,
+    "type": 1.0,
+    "venue": 1.0,
+    "volume": 0.4,
+    "year": 1.0
+   },
+   "europepmc": {
+    "abstract": 1.0,
+    "authors": 1.0,
+    "doi": 1.0,
+    "issue": 1.0,
+    "pages": 1.0,
+    "pmcid": 1.0,
+    "pmid": 1.0,
+    "references": 0.0,
+    "title": 1.0,
+    "type": 1.0,
+    "venue": 1.0,
+    "volume": 1.0,
+    "year": 1.0
+   },
+   "publisher": {
+    "abstract": 0.0,
+    "authors": 1.0,
+    "doi": 1.0,
+    "issue": 1.0,
+    "pages": 1.0,
+    "pmcid": 0.0,
+    "pmid": 0.0,
+    "references": 0.0,
+    "title": 1.0,
+    "type": 1.0,
+    "venue": 1.0,
+    "volume": 1.0,
+    "year": 1.0
+   }
+  },
+  "stats": {
+   "conflicts": 4,
+   "multi_source_works": 2,
+   "records": 8,
+   "retracted_works": 0,
+   "single_source_works": 4,
+   "works": 6
+  },
+  "systematically_missing_fields": {
+   "crossref": [
+    "pmid",
+    "pmcid"
+   ],
+   "europepmc": [
+    "references"
+   ],
+   "publisher": [
+    "abstract",
+    "references",
+    "pmid",
+    "pmcid"
+   ]
+  },
+  "works_with_missing_fields": {
+   "abstract": [
+    "W169f29e50e68",
+    "W98b6951053db",
+    "Wbf4b54793784"
+   ],
+   "issue": [
+    "W169f29e50e68",
+    "W98b6951053db",
+    "Wbf4b54793784"
+   ],
+   "pages": [
+    "W169f29e50e68",
+    "W98b6951053db",
+    "Wbf4b54793784"
+   ],
+   "references": [
+    "W169f29e50e68",
+    "W7e3d7c55bc9f",
+    "W98b6951053db",
+    "Wbf4b54793784"
+   ],
+   "volume": [
+    "W169f29e50e68",
+    "W98b6951053db",
+    "Wbf4b54793784"
+   ]
+  }
+ },
+ "evidence": {
+  "queries": [
+   {
+    "file": "materials/crossref_search_cong.json",
+    "hits": 15278461,
+    "note": "Crossref did not echo the query string (e.g. query.bibliographic); params recorded as embedded",
+    "origin": "captured_in_materials",
+    "params": {
+     "search-terms": null,
+     "start-index": 0
+    },
+    "query_id": "Q001",
+    "returned": 3,
+    "sha256": "cc4607ec687f210573a225626069fdb2f7f5b653ece82c48d043a3ff3f189bfc",
+    "source": "crossref"
+   },
+   {
+    "file": "materials/crossref_work_cong.json",
+    "hits": null,
+    "note": "query parameters not embedded in response (single-work lookup or stripped capture)",
+    "origin": "captured_in_materials",
+    "params": null,
+    "query_id": "Q002",
+    "returned": 1,
+    "sha256": "acef432058c787b47b352d2025e901783cb8aeff2a61d54ef4919a3b05efe81f",
+    "source": "crossref"
+   },
+   {
+    "file": "materials/crossref_work_jinek.json",
+    "hits": null,
+    "note": "query parameters not embedded in response (single-work lookup or stripped capture)",
+    "origin": "captured_in_materials",
+    "params": null,
+    "query_id": "Q003",
+    "returned": 1,
+    "sha256": "e057bc9c9600df75c654b338dd6825861da76ee7cb1a77189556d3b0304ecdb3",
+    "source": "crossref"
+   },
+   {
+    "file": "materials/europepmc_search_jinek.json",
+    "hits": 1,
+    "note": null,
+    "origin": "captured_in_materials",
+    "params": {
+     "cursorMark": "*",
+     "pageSize": 5,
+     "queryString": "TITLE:\"Programmable Dual-RNA-Guided DNA Endonuclease\"",
+     "resultType": "core",
+     "sort": "",
+     "synonym": false
+    },
+    "query_id": "Q004",
+    "returned": 1,
+    "sha256": "b4d71524d014391167ab5eeb10e35f0af6e0c968af78ab088d1052e0ac567166",
+    "source": "europepmc"
+   },
+   {
+    "file": "materials/europepmc_search_mali.json",
+    "hits": 1,
+    "note": null,
+    "origin": "captured_in_materials",
+    "params": {
+     "cursorMark": "*",
+     "pageSize": 5,
+     "queryString": "TITLE:\"RNA-Guided Human Genome Engineering via Cas9\"",
+     "resultType": "core",
+     "sort": "",
+     "synonym": false
+    },
+    "query_id": "Q005",
+    "returned": 1,
+    "sha256": "3ad342f2007fb7022f165bc452c7da74ac60558d775c42cb5d85baac91e12ac4",
+    "source": "europepmc"
+   },
+   {
+    "file": "materials/publisher_record_cong.json",
+    "hits": null,
+    "note": "query parameters not embedded in response (publisher/generic capture)",
+    "origin": "captured_in_materials",
+    "params": null,
+    "query_id": "Q006",
+    "returned": null,
+    "sha256": "2a106d3603b840891965302d44bcbed6e6203219a7ec3a46ec206b237689a67a",
+    "source": "publisher"
+   }
+  ],
+  "raw_files": [
+   {
+    "path": "materials/crossref_search_cong.json",
+    "sha256": "cc4607ec687f210573a225626069fdb2f7f5b653ece82c48d043a3ff3f189bfc",
+    "source": "crossref",
+    "records": 3
+   },
+   {
+    "path": "materials/crossref_work_cong.json",
+    "sha256": "acef432058c787b47b352d2025e901783cb8aeff2a61d54ef4919a3b05efe81f",
+    "source": "crossref",
+    "records": 1
+   },
+   {
+    "path": "materials/crossref_work_jinek.json",
+    "sha256": "e057bc9c9600df75c654b338dd6825861da76ee7cb1a77189556d3b0304ecdb3",
+    "source": "crossref",
+    "records": 1
+   },
+   {
+    "path": "materials/europepmc_search_jinek.json",
+    "sha256": "b4d71524d014391167ab5eeb10e35f0af6e0c968af78ab088d1052e0ac567166",
+    "source": "europepmc",
+    "records": 1
+   },
+   {
+    "path": "materials/europepmc_search_mali.json",
+    "sha256": "3ad342f2007fb7022f165bc452c7da74ac60558d775c42cb5d85baac91e12ac4",
+    "source": "europepmc",
+    "records": 1
+   },
+   {
+    "path": "materials/publisher_record_cong.json",
+    "sha256": "2a106d3603b840891965302d44bcbed6e6203219a7ec3a46ec206b237689a67a",
+    "source": "publisher",
+    "records": 1
+   }
+  ],
+  "provenance_chain": "source -> query_id -> raw file + JSON pointer -> normalized rec_id -> cluster edge (dedup evidence) -> merged work (field_provenance per field)",
+  "reference_graph": {
+   "stats": {
+    "matched_within_corpus": 2,
+    "reference_edges": 79,
+    "unmatched_cited": 77
+   },
+   "matched_edges": [
+    {
+     "citing_work_id": "Wfef53642db06",
+     "match_basis": "exact_doi",
+     "matched_work_id": "W90003df417b2",
+     "ref_doi": "10.1126/science.1225829",
+     "ref_key": "e_1_3_2_13_2",
+     "ref_title": null,
+     "ref_year": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ]
+    },
+    {
+     "citing_work_id": "Wfef53642db06",
+     "match_basis": "exact_doi",
+     "matched_work_id": "W7e3d7c55bc9f",
+     "ref_doi": "10.1126/science.1232033",
+     "ref_key": "e_1_3_2_29_2",
+     "ref_title": null,
+     "ref_year": null,
+     "sources": [
+      {
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref"
+      }
+     ]
+    }
+   ],
+   "note": "Unmatched cited works are coverage gaps: they are cited by corpus papers but not present in the provided materials. They are NOT fabricated into the result set."
+  },
+  "screening": {
+   "ranking_rule": "tier(include,borderline) -> relevance desc -> evidence strength desc -> year desc -> work_id asc",
+   "included": [
+    {
+     "decision": {
+      "decision": "include",
+      "reason": "Jinek et al. 2012 Science: foundational demonstration of a programmable dual-RNA-guided Cas9 DNA endonuclease; directly answers the research question on CRISPR-Cas9 foundations.",
+      "relevance": 3,
+      "work_id": "W90003df417b2"
+     },
+     "doi": "10.1126/science.1225829",
+     "rank": 1,
+     "sources": [
+      {
+       "query_id": "Q003",
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_jinek:10.1126/science.1225829",
+       "source": "crossref",
+       "source_file": "materials/crossref_work_jinek.json"
+      },
+      {
+       "query_id": "Q004",
+       "raw_pointer": "/resultList/result/0",
+       "rec_id": "europepmc:europepmc_search_jinek:22745249",
+       "source": "europepmc",
+       "source_file": "materials/europepmc_search_jinek.json"
+      }
+     ],
+     "title": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+     "work_id": "W90003df417b2",
+     "year": 2012
+    },
+    {
+     "decision": {
+      "decision": "include",
+      "reason": "Mali et al. 2013 Science: foundational RNA-guided human genome engineering via Cas9; directly answers the research question.",
+      "relevance": 3,
+      "work_id": "W7e3d7c55bc9f"
+     },
+     "doi": "10.1126/science.1232033",
+     "rank": 2,
+     "sources": [
+      {
+       "query_id": "Q005",
+       "raw_pointer": "/resultList/result/0",
+       "rec_id": "europepmc:europepmc_search_mali:23287722",
+       "source": "europepmc",
+       "source_file": "materials/europepmc_search_mali.json"
+      }
+     ],
+     "title": "RNA-guided human genome engineering via Cas9.",
+     "work_id": "W7e3d7c55bc9f",
+     "year": 2013
+    },
+    {
+     "decision": {
+      "decision": "include",
+      "reason": "Cong et al. 2013 Science: foundational multiplex CRISPR/Cas9 genome engineering in human cells; directly answers the research question.",
+      "relevance": 3,
+      "work_id": "Wfef53642db06"
+     },
+     "doi": "10.1126/science.1231143",
+     "rank": 3,
+     "sources": [
+      {
+       "query_id": "Q002",
+       "raw_pointer": "/message",
+       "rec_id": "crossref:crossref_work_cong:10.1126/science.1231143",
+       "source": "crossref",
+       "source_file": "materials/crossref_work_cong.json"
+      },
+      {
+       "query_id": "Q006",
+       "raw_pointer": "",
+       "rec_id": "publisher:publisher_record_cong:0",
+       "source": "publisher",
+       "source_file": "materials/publisher_record_cong.json"
+      }
+     ],
+     "title": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
+     "work_id": "Wfef53642db06",
+     "year": 2013
+    }
+   ],
+   "excluded": [
+    {
+     "decision": {
+      "decision": "exclude",
+      "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; a post-publication recommendation, not a foundational research article; outside the research question scope.",
+      "relevance": 0,
+      "work_id": "W169f29e50e68"
+     },
+     "work_id": "W169f29e50e68"
+    },
+    {
+     "decision": {
+      "decision": "exclude",
+      "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; not a foundational research article; excluded for the same scope reason.",
+      "relevance": 0,
+      "work_id": "W98b6951053db"
+     },
+     "work_id": "W98b6951053db"
+    },
+    {
+     "decision": {
+      "decision": "exclude",
+      "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; not a foundational research article; excluded for the same scope reason.",
+      "relevance": 0,
+      "work_id": "Wbf4b54793784"
+     },
+     "work_id": "Wbf4b54793784"
+    }
+   ],
+   "decisions_file": "decisions.jsonl (example decisions in decisions_example.json)"
+  }
+ },
+ "status": {
+  "state": "partial",
+  "completed": [
+   "inventory",
+   "normalize",
+   "queries",
+   "dedup",
+   "merge",
+   "coverage",
+   "references",
+   "screen"
+  ],
+  "unfinished": [
+   "arxiv source coverage: declared in case.sources but no arxiv materials provided (no live retrieval permitted)"
+  ],
+  "gaps": [
+   {
+    "detail": "arxiv",
+    "kind": "declared_source_unavailable"
+   }
+  ],
+  "unavailable_fields": {},
+  "uncertainty": [
+   "Publisher/generic adapters use heuristic schema detection; verify field_provenance for those records.",
+   "Fuzzy dedup thresholds are conservative; borderline pairs remain separate unless arbitrated.",
+   "Citation counts are per-source and not comparable across databases.",
+   "Coverage is bounded by the provided materials; no claim is made about global literature coverage.",
+   "Publisher-shape record is an interface fixture constructed from real Crossref metadata (labeled in the file); adapter detection is heuristic.",
+   "Screening decisions are example agent judgments, not ground truth."
+  ],
+  "screening_stats": {
+   "borderline": 0,
+   "decided": 6,
+   "excluded": 3,
+   "included": 3,
+   "invalid": 0,
+   "uncovered": 0,
+   "works": 6
+  }
+ }
+}

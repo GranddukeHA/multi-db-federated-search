@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Source registry for query orchestration. Documents each database's query syntax, field capabilities, rate limits and authorization so queries are planned per source instead of copied verbatim. Offline-first: fixed cases provide captured responses; live queries are OPTIONAL and only when the case explicitly permits network access.",
+  "sources": {
+    "crossref": {
+      "display_name": "Crossref REST API",
+      "base_url": "https://api.crossref.org",
+      "query_syntax": {
+        "works_search": "GET /works?query=<terms>&filter=type:journal-article,from-pub-date:2018-01-01&rows=100&cursor=*",
+        "field_queries": "query.title=, query.author=, query.bibliographic=, query.container-title=",
+        "doi_lookup": "GET /works/{doi}",
+        "pagination": "deep paging via cursor=* then cursor=<next-cursor>; rows<=1000; offset paging limited to 10000",
+        "filters": "from-pub-date, until-pub-date, type, issn, doi, prefix, member, has-references, has-abstract, is-update"
+      },
+      "field_capabilities": ["DOI", "title", "author(given/family/ORCID)", "container-title", "ISSN", "issued/published-print/published-online", "type", "abstract(often absent)", "reference(deposited only)", "is-referenced-by-count", "update-to(retractions)", "volume/issue/page", "license", "URL"],
+      "not_provided": ["PMID", "PMCID", "full text", "citation context"],
+      "rate_limits": "public pool ~50 req/s soft; polite pool via mailto in User-Agent or mailto param; 429 with Retry-After; back off exponentially",
+      "authorization": "none for public metadata; do not send credentials; no scraping of publisher full text",
+      "response_shape": "message.items[] for work-list; message for single work; message.query holds executed query params; message.total-results; next-cursor",
+      "identity_semantics": "DOI is registry of record; issued = earliest known publication date",
+      "default_priority": 1
+    },
+    "europepmc": {
+      "display_name": "Europe PMC REST API",
+      "base_url": "https://www.ebi.ac.uk/europepmc/webservices/rest",
+      "query_syntax": {
+        "search": "GET /search?query=<terms>&format=json&pageSize=100&cursorMark=*",
+        "field_queries": "TITLE:, AUTH:, ABSTRACT:, DOI:, ISSN:, PUB_YEAR:, SRC:MED|PMC|PPR, IN_EPMC:Y, OPEN_ACCESS:Y",
+        "doi_lookup": "query=DOI:\"10.xxxx/yyy\"",
+        "pagination": "cursorMark=* then nextCursorMark; pageSize<=1000",
+        "result_types": "lite (ids+core bibliographic), core (adds abstract/affiliations/fullTextUrl), idlist"
+      },
+      "field_capabilities": ["pmid", "pmcid", "doi", "title", "authorString/authorList", "journalTitle(often abbreviated)", "journalInfo(volume/issue/ISSN)", "pubYear(issue year)", "firstPublicationDate", "pubTypeList", "abstractText(core)", "citedByCount", "commentCorrectionList(retractions/corrections)", "isOpenAccess", "fullTextUrlList"],
+      "not_provided": ["Crossref deposited reference list (only in fulltext XML)", "publisher license details"],
+      "rate_limits": "be polite: <=3 req/s sustained; 429/503 back off; large batches use idlist POST",
+      "authorization": "none for public metadata",
+      "response_shape": "hitCount, request{query,resultType,cursorMark,pageSize}, resultList.result[], nextCursorMark",
+      "identity_semantics": "pmid/pmcid are MEDLINE/PMC identities; doi may be absent; source=PPR records are preprints with their own ids",
+      "default_priority": 2
+    },
+    "publisher": {
+      "display_name": "Publisher metadata (shape varies by publisher)",
+      "base_url": null,
+      "query_syntax": {"note": "No uniform API. In fixed cases, publisher responses are captured files; detect schema heuristically (title/doi/authors/year keys). Live publisher endpoints require per-publisher authorization and are out of scope unless the case explicitly provides them."},
+      "field_capabilities": ["title", "doi", "authors", "year/publication_date", "journal", "abstract", "volume/issue/pages", "type", "sometimes references"],
+      "not_provided": ["uniform vocabulary", "PMID/PMCID usually"],
+      "rate_limits": "per-publisher terms; do not bypass paywalls or robots restrictions",
+      "authorization": "only what the case materials provide; never aggregate unauthorized data to unapproved services",
+      "response_shape": "heterogeneous JSON; adapter records detection confidence and keeps raw",
+      "identity_semantics": "publisher DOI usually equals Crossref DOI; display dates may be issue dates",
+      "default_priority": 3
+    },
+    "arxiv": {
+      "display_name": "arXiv (preprints)",
+      "base_url": "http://export.arxiv.org/api",
+      "query_syntax": {"search": "GET /query?search_query=all:<terms>&start=0&max_results=50", "id_lookup": "id_list=<id1,id2>"},
+      "field_capabilities": ["arxiv_id", "title", "authors", "published/updated", "abstract", "categories", "doi(if published)"],
+      "not_provided": ["peer-reviewed status", "journal venue unless published"],
+      "rate_limits": "1 req per 3 seconds; burst<=1",
+      "authorization": "none for public metadata",
+      "response_shape": "Atom XML; JSON captures may appear in cases",
+      "identity_semantics": "arXiv id versions (v1,v2) are versions of the SAME work; a later journal DOI is a related-but-distinct publication event - link, do not silently merge unless case asks for work-level collapsing",
+      "default_priority": 4
+    }
+  },
+  "orchestration_rules": [
+    "Plan queries per source using its own syntax and field capabilities; never copy one query string verbatim to all sources.",
+    "Offline-first: enumerate captured responses in the input materials first; a query is 'covered' if a captured response's embedded params match it. Only issue live queries for uncovered needs AND when the case explicitly permits network access.",
+    "Record every query (issued or found-in-materials) with source, params, file, sha256, hit count, returned count.",
+    "Respect rate limits; on 429/5xx back off (1s,2s,4s, max 3 retries) then record a gap and continue with other sources.",
+    "Pagination: follow cursor/nextCursorMark until exhausted or budget reached; record partial pagination as a gap.",
+    "Timeouts: 30s per request live; never let one source block the pipeline."
+  ],
+  "live_mode_policy": "Disabled by default. Enable only if case.json/task.md explicitly authorizes live retrieval. Any live failure is recorded in status.gaps; results remain source-bound to what was actually retrieved."
+}

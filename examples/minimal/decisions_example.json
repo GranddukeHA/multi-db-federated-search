@@ -1,0 +1,11 @@
+{
+  "note": "EXAMPLE screening decisions for the minimal demo case (demo-minimal-001). Decisions are agent judgments tied to the demo research question; each carries a reason. This file illustrates the decisions.jsonl interface.",
+  "decisions": [
+    {"work_id": "W90003df417b2", "decision": "include", "relevance": 3, "reason": "Jinek et al. 2012 Science: foundational demonstration of a programmable dual-RNA-guided Cas9 DNA endonuclease; directly answers the research question on CRISPR-Cas9 foundations."},
+    {"work_id": "Wfef53642db06", "decision": "include", "relevance": 3, "reason": "Cong et al. 2013 Science: foundational multiplex CRISPR/Cas9 genome engineering in human cells; directly answers the research question."},
+    {"work_id": "W7e3d7c55bc9f", "decision": "include", "relevance": 3, "reason": "Mali et al. 2013 Science: foundational RNA-guided human genome engineering via Cas9; directly answers the research question."},
+    {"work_id": "W169f29e50e68", "decision": "exclude", "relevance": 0, "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; a post-publication recommendation, not a foundational research article; outside the research question scope."},
+    {"work_id": "W98b6951053db", "decision": "exclude", "relevance": 0, "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; not a foundational research article; excluded for the same scope reason."},
+    {"work_id": "Wbf4b54793784", "decision": "exclude", "relevance": 0, "reason": "Faculty Opinions recommendation record (Crossref type=dataset) about the Cong paper; not a foundational research article; excluded for the same scope reason."}
+  ]
+}

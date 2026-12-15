@@ -1,0 +1,34 @@
+{
+ "_fixture_note": "Publisher-shape INTERFACE FIXTURE for the minimal example, constructed from real Crossref metadata for DOI 10.1126/science.1231143 (captured 2026-12-16). Not a captured publisher response; schema is illustrative of a common publisher JSON shape.",
+ "article_id": "science.1231143",
+ "doi": "10.1126/science.1231143",
+ "title": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
+ "authors": [
+  "Le Cong",
+  "F. Ann Ran",
+  "David Cox",
+  "Shuailiang Lin",
+  "Robert Barretto",
+  "Naomi Habib",
+  "Patrick D. Hsu",
+  "Xuebing Wu",
+  "Wenyan Jiang",
+  "Luciano A. Marraffini",
+  "Feng Zhang"
+ ],
+ "journal": "Science",
+ "issn": [
+  "0036-8075",
+  "1095-9203"
+ ],
+ "publisher": "American Association for the Advancement of Science (AAAS)",
+ "publication_date": "2013-02-15",
+ "year": 2013,
+ "volume": "339",
+ "issue": "6121",
+ "first_page": "819",
+ "last_page": "823",
+ "article_type": "Research Article",
+ "abstract": null,
+ "url": "https://doi.org/10.1126/science.1231143"
+}

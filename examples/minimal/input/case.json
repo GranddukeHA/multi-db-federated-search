@@ -1,0 +1,19 @@
+{
+  "case_id": "demo-minimal-001",
+  "example_notice": "MINIMAL INVOCATION EXAMPLE (示例). This is a synthetic case definition for demonstrating the skill interface. It is NOT one of the platform's three fixed cases and its outputs are illustrative, not formal test answers.",
+  "title": "CRISPR-Cas9 foundational papers: federated candidate set",
+  "research_question": "Which foundational papers established programmable CRISPR-Cas9 genome engineering (2012-2013), and what is the verified bibliographic identity of each across databases?",
+  "sources": ["crossref", "europepmc", "publisher", "arxiv"],
+  "constraints": {
+    "network": "forbidden",
+    "note": "All evidence must come from the captured responses under materials/. No live retrieval."
+  },
+  "materials_dir": "materials",
+  "output_contract": {
+    "merged_records": "list of deduplicated merged works: identifiers, bibliographic fields with semantics, per-field provenance, sources",
+    "dedup_report": "clusters and merge decisions with evidence; arbitration entries and their resolutions",
+    "coverage_report": "source-by-field coverage matrix, single-source works, systematically missing fields, declared-but-unavailable sources",
+    "evidence": "query log (source, parameters, raw file, sha256, hits) and provenance chain for every merged record",
+    "status": "overall state (complete|partial|failed), gaps, completed/unfinished parts, uncertainty"
+  }
+}

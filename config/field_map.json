@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Cross-source field mapping for federated literature search. Each unified field lists per-source extraction paths and semantic notes. 'missing' semantics: not_provided_by_source (field absent from that source's schema), empty_in_source (field present but empty), unparsed (present but could not be parsed).",
+  "identity_fields": {
+    "doi": {
+      "normalization": "strip URL prefix (https://doi.org/, http://dx.doi.org/, doi:), lowercase, trim whitespace",
+      "crossref": {"path": "DOI", "semantics": "registered DOI, authoritative registry of record"},
+      "europepmc": {"path": "doi", "semantics": "DOI as indexed by EuropePMC; may be absent for PMID-only records"},
+      "publisher": {"path": "doi|DOI|article_doi|metadata.doi", "semantics": "publisher-assigned DOI; usually equal to Crossref DOI"},
+      "arxiv": {"path": "arxiv_id|id", "semantics": "arXiv identifier is NOT a DOI unless a DOI is separately listed"}
+    },
+    "pmid": {
+      "normalization": "digits only, string",
+      "crossref": {"path": null, "semantics": "not provided by Crossref work schema"},
+      "europepmc": {"path": "pmid", "semantics": "PubMed ID; only for MEDLINE-indexed records"},
+      "publisher": {"path": "pmid|PMID", "semantics": "rarely provided"}
+    },
+    "pmcid": {
+      "normalization": "uppercase, ensure PMC prefix",
+      "crossref": {"path": null, "semantics": "not provided by Crossref work schema"},
+      "europepmc": {"path": "pmcid", "semantics": "PubMed Central ID; implies full text in PMC"},
+      "publisher": {"path": "pmcid|PMCID", "semantics": "rarely provided"}
+    },
+    "arxiv_id": {
+      "normalization": "strip version suffix for identity matching, keep version in raw",
+      "crossref": {"path": "relation.is-preprint-of[]|institution[].name", "semantics": "Crossref posted-content may carry arXiv relation; journal-article records usually do not"},
+      "europepmc": {"path": "fullTextUrlList.fullTextUrl[] (url contains arxiv.org)", "semantics": "preprint records (source=PPR) may carry arXiv id in id field"},
+      "publisher": {"path": "arxiv_id", "semantics": "rarely provided"}
+    }
+  },
+  "descriptive_fields": {
+    "title": {
+      "normalization": "NFKC, strip HTML/JATS tags, collapse whitespace, casefold for matching only (display keeps original case)",
+      "crossref": {"path": "title[0]", "semantics": "registered title; may contain markup"},
+      "europepmc": {"path": "title", "semantics": "indexed title; trailing period common; may include '[Retracted]' style prefixes"},
+      "publisher": {"path": "title|article_title|metadata.title", "semantics": "publisher display title; may include subtitle separated by colon"}
+    },
+    "authors": {
+      "normalization": "list of {family, given, full, orcid, affiliation}; parse 'Family G' / 'Given Family' forms; keep original string in full",
+      "crossref": {"path": "author[]", "semantics": "given/family structured; ORCID authenticated flag; affiliation list; sequence field"},
+      "europepmc": {"path": "authorList.author[]", "semantics": "lastName/firstName/initials; authorString is 'Family G, ...' compressed form; collectiveName for groups"},
+      "publisher": {"path": "authors|author|metadata.authors", "semantics": "shape varies: list of strings or objects; heuristic parse"}
+    },
+    "venue": {
+      "normalization": "{name, issn[], publisher}; ISSN normalized to NNNN-NNNN",
+      "crossref": {"path": "container-title[0], ISSN[], publisher", "semantics": "container-title is journal/proceedings name as registered"},
+      "europepmc": {"path": "journalTitle, journalInfo.journal.{ISSN,essn}", "semantics": "journalTitle may be abbreviated (e.g. 'Nat Biotechnol'); ISO abbreviation differs from Crossref full title"},
+      "publisher": {"path": "journal|venue|container_title", "semantics": "publisher display name"}
+    },
+    "year": {
+      "normalization": "integer; semantics MUST be recorded because sources disagree legitimately",
+      "crossref": {"path": "issued.date-parts[0][0]", "semantics": "earliest known publication date (online or print, whichever is earlier)"},
+      "crossref_print": {"path": "published-print.date-parts[0][0]", "semantics": "print issue year"},
+      "crossref_online": {"path": "published-online.date-parts[0][0]", "semantics": "online-first year"},
+      "europepmc": {"path": "pubYear", "semantics": "journal issue year; firstPublicationDate is the online/first date"},
+      "europepmc_first": {"path": "firstPublicationDate", "semantics": "first publication date (often online-first)"},
+      "publisher": {"path": "year|publication_date|published", "semantics": "publisher display date; parse year only with semantics note"},
+      "merge_rule": "earliest_publication_year: min over all dated semantics; record every alternative with its semantics; differences >=1 year are logged as conflicts with resolution rule, never silently overwritten"
+    },
+    "type": {
+      "normalization": "unified vocabulary: journal-article | proceedings-article | preprint | book-chapter | book | report | dataset | other",
+      "crossref": {"path": "type", "semantics": "Crossref type vocabulary (journal-article, proceedings-article, posted-content, book-chapter, ...); posted-content => preprint"},
+      "europepmc": {"path": "pubTypeList.pubType[]", "semantics": "publication types list; 'Journal Article', 'Review', 'Preprint'; source=PPR => preprint"},
+      "publisher": {"path": "type|article_type|document_type", "semantics": "publisher-specific vocabulary"}
+    },
+    "abstract": {
+      "normalization": "strip JATS/HTML tags, collapse whitespace; keep full text, no truncation in storage",
+      "crossref": {"path": "abstract", "semantics": "optional; may contain JATS markup; often absent"},
+      "europepmc": {"path": "abstractText", "semantics": "usually present for MEDLINE records; may include structured section labels"},
+      "publisher": {"path": "abstract|description", "semantics": "varies"}
+    },
+    "volume_issue_pages": {
+      "crossref": {"path": "volume, issue, page", "semantics": "registered bibliographic coden"},
+      "europepmc": {"path": "journalInfo.volume, journalInfo.issue, pageInfo", "semantics": "indexed bibliographic coden"},
+      "publisher": {"path": "volume, issue, pages|first_page|last_page", "semantics": "varies"}
+    },
+    "references": {
+      "crossref": {"path": "reference[]", "semantics": "reference list as deposited; key/DOI/unstructured; not all publishers deposit references"},
+      "europepmc": {"path": "references (only in core/fulltext XML resultType)", "semantics": "not present in lite/core JSON search results; do not assume"},
+      "publisher": {"path": "references|bibliography", "semantics": "varies; often absent"},
+      "merge_rule": "union by normalized DOI else normalized (key|unstructured|article-title); keep per-source provenance; unmatched references are coverage gaps, never fabricated"
+    },
+    "citation_counts": {
+      "crossref": {"path": "is-referenced-by-count", "semantics": "citations counted by Crossref (deposited references only)"},
+      "europepmc": {"path": "citedByCount", "semantics": "citations counted by EuropePMC (different corpus)"},
+      "merge_rule": "NEVER sum or average across sources; keep per-source dict with semantics"
+    },
+    "retraction_flags": {
+      "crossref": {"path": "update-to[] where type in {retraction, withdrawal}", "semantics": "Crossref updates; also relation field"},
+      "europepmc": {"path": "commentCorrectionList.commentCorrection[] where type contains 'Retraction'", "semantics": "linked retraction notices; title may carry retraction marker"},
+      "publisher": {"path": "retracted|is_retracted|notice", "semantics": "varies"},
+      "merge_rule": "flag if ANY source flags; keep evidence; never silently drop the record"
+    }
+  },
+  "unified_record_schema": {
+    "rec_id": "string: <source>:<file-stem>:<native-id-or-index>",
+    "source": "crossref|europepmc|publisher|arxiv|generic",
+    "source_file": "input-relative path of raw response",
+    "raw_pointer": "JSON pointer into raw response (e.g. /message/items/3)",
+    "native_ids": {"doi": "str|null", "pmid": "str|null", "pmcid": "str|null", "arxiv_id": "str|null", "publisher_id": "str|null"},
+    "title": "str|null",
+    "authors": [{"family": "str|null", "given": "str|null", "full": "str", "orcid": "str|null", "affiliation": "str|null"}],
+    "venue": {"name": "str|null", "issn": [], "publisher": "str|null"},
+    "dates": {"issued": "str|null", "published_print": "str|null", "published_online": "str|null", "first_publication": "str|null", "pub_year": "int|null"},
+    "year": "int|null (merged per earliest_publication_year rule)",
+    "year_semantics": "str",
+    "type": "unified vocabulary",
+    "type_raw": "source vocabulary",
+    "abstract": "str|null",
+    "volume": "str|null", "issue": "str|null", "pages": "str|null",
+    "references": [{"key": "str|null", "doi": "str|null", "title": "str|null", "year": "int|null", "raw": "str|null"}],
+    "citation_counts": {"crossref_is_referenced_by_count": "int|null", "europepmc_citedByCount": "int|null"},
+    "flags": {"retracted": false, "correction": false, "preprint": false},
+    "url": "str|null",
+    "field_provenance": {"<field>": {"source": "...", "raw_pointer": "...", "original_value": "..."}},
+    "missing_fields": [{"field": "...", "reason": "not_provided_by_source|empty_in_source|unparsed"}],
+    "normalization_notes": []
+  }
+}
